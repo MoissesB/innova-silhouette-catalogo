@@ -8,6 +8,7 @@
     "Mujer": ["Women", "Femme"],
     "Idioma": ["Language", "Langue"],
     "Inicio |": ["Home |", "Accueil |"],
+    "Catálogo |": ["Catalogue |", "Catalogue |"],
     "Catálogo completo |": ["Complete catalogue |", "Catalogue complet |"],
     "Continúe explorando la colección.": ["Explore more of the collection.", "Poursuivez votre découverte de la collection."],
     "Catálogo Silhouette": ["Silhouette catalogue", "Catalogue Silhouette"],
