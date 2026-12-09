@@ -1,3 +1,3 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
-const file="assets/index-CyP19hpz-cart20261209-globalmin20261209.js";const helper=fs.readFileSync(file,'utf8').split('\n')[0];
+const file="assets/index-CyP19hpz-cart20261209-customer20261209a.js";const helper=fs.readFileSync(file,'utf8').split('\n')[0];
 for(const referrer of ['https://innova-boutique.com/silhouette/','https://roraimamx.com/']){const posted=[];const context={URL,document:{referrer},window:{parent:{postMessage:(data,origin)=>posted.push({data,origin})}}};vm.runInNewContext(helper+'this.opened=innovaOpenGlobalOrder()',context);assert.equal(context.opened,referrer.includes('innova-boutique'));assert.equal(posted.length,context.opened?1:0)}console.log('PASS embedded Innova opens authoritative global order; other parents unchanged');
