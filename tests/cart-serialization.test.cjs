@@ -1,5 +1,5 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
-const file='assets/index-CyP19hpz-cart20261209.js';const js=fs.readFileSync(file,'utf8');const start=js.indexOf('function hl(o,a){'),end=js.indexOf('const Oa=',start);const fn=js.slice(start,end);
+const file='assets/index-CyP19hpz-cart20261209-globalmin20261209.js';const js=fs.readFileSync(file,'utf8');const start=js.indexOf('function hl(o,a){'),end=js.indexOf('const Oa=',start);const fn=js.slice(start,end);
 const posted=[];const receiver={postMessage(payload){posted.push(structuredClone(payload))}};
 const context={window:{parent:receiver,location:{href:'https://example.test/'}},je:'https://innova-boutique.com',ve:x=>x,gl:()=>({dataset:{ready:'true'},contentWindow:receiver})};
 vm.runInNewContext(fn+'this.send=hl',context);
